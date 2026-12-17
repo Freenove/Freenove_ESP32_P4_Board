@@ -32,13 +32,13 @@ The Freenove ESP32-P4 Board is a development board based on the ESP32-P4 chip. T
 .. table::
     :align: center
     :class: table-line
+    :width: 50%
 
-    +----------+----------+
-    | PCB      | IPEX     |
-    | Antenna  | Antenna  |
-    |          |          |
-    | |img2|   | |img3|   |
-    +----------+----------+
+    +-----------------------+
+    | ESP32-C6-MINI module  |
+    |                       |
+    | |img2|                |
+    +-----------------------+
 
 The hardware interfaces of the Freenove ESP32-P4 Board are arranged as follows:
 
@@ -258,10 +258,7 @@ For more information, please refer to the official ESP32-P4 datasheet: https://d
 
 
 .. |img2| image:: ../_static/imgs/Preface/Preface_00.png
-   :width: 53%
-   :class: no-scaled-link
-.. |img3| image:: ../_static/imgs/Preface/Preface_01.png
-   :width: 59%
+   :width: 62%
    :class: no-scaled-link
 .. |img5| image:: ../_static/imgs/Preface/Preface_03.png
 .. |img6| image:: ../_static/imgs/Preface/Preface_04.png
