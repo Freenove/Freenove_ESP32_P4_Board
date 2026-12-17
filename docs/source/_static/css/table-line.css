@@ -1,0 +1,105 @@
+/* Keep table-line pictures inside the cell so the right border stays visible. */
+.wy-table-responsive {
+    overflow-x: visible;
+}
+
+.rst-content table.table-line {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+}
+
+.rst-content table.table-line td,
+.rst-content table.table-line th {
+    overflow: hidden;
+    word-wrap: break-word;
+    text-align: left;
+    vertical-align: top;
+}
+
+.rst-content table.num-1 td:nth-child(1),
+.rst-content table.num-1 th:nth-child(1),
+.rst-content table.num-2 td:nth-child(2),
+.rst-content table.num-2 th:nth-child(2),
+.rst-content table.num-3 td:nth-child(3),
+.rst-content table.num-3 th:nth-child(3) {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.rst-content table.table-line td p:has(> img) {
+    text-align: center;
+}
+
+/* An icon that is the only thing in its cell sits in the middle of the row. */
+.rst-content table.table-line td:has(> p > img):not(:has(> p + p)) {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.rst-content table.table-line td .line-block {
+    margin-bottom: 0;
+}
+
+/* A short picture beside a taller one stays centered. Its caption stays on top. */
+.rst-content table.table-line tr:has(td > p + p > img[style*="width"]) {
+    display: flex;
+}
+
+.rst-content table.table-line tr:has(td > p + p > img[style*="width"]) > td {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.rst-content table.table-line tr:has(td > p + p > img[style*="width"]) > td > p:has(> img) {
+    margin-top: auto;
+    margin-bottom: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rst-content table.table-line img {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0.35em 0.4em;
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.rst-content p.center {
+    text-align: center;
+}
+
+.rst-content img.align-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.rst-content img.align-center + img.align-center {
+    margin-top: 1.5em;
+}
+
+.rst-content img.image-border,
+.rst-content .image-border img {
+    border: 1px solid #000000 !important;
+    margin-bottom: 2rem !important;
+    max-width: 100%;
+    height: auto !important;
+    box-sizing: border-box;
+}
+
+.rst-content table.zebra tr:has(.row-mark) td {
+    background-color: #ffc000 !important;
+}
+
+.rst-content img.inline-icon {
+    display: inline;
+    vertical-align: middle;
+    margin: 0 0.12em;
+    height: 1.35em;
+    width: auto;
+}
