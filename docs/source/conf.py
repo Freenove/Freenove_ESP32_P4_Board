@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, pathlib.Path(__file__).parents[2].resolve().as_posix())
 
-repo_url = "https://github.com/Freenove/Freenove_ESP32_S3_Display"
+repo_url = "https://github.com/Freenove/Freenove_ESP32_P4_Board"
 repo_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "freenove_Kit")
 
 if os.environ.get("FREENOVE_LOCAL_PREVIEW") == "True" and os.path.isdir(repo_dir):

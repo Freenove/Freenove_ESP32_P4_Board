@@ -2,7 +2,7 @@
 FNK0117
 ######################################################
 
-Freenove ESP32 S3 Display
+Freenove ESP32-P4 Board
 ******************************************************
 
 Download
@@ -10,7 +10,7 @@ Download
 
 Please download the full resources including code examples, datasheets, etc. first.
 
-`Click to download <https://github.com/Freenove/Freenove_ESP32_S3_Display/archive/refs/heads/main.zip>`_
+`Click to download <https://github.com/Freenove/Freenove_ESP32_P4_Board/archive/refs/heads/main.zip>`_
 
 Support
 ====================================================
